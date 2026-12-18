@@ -1,4 +1,4 @@
-# BTP-1-Project — BMW iDrive Gesture-Driven Media Control System
+# iDrive Gesture-Driven Media Control System
 
 A **touchless gesture-driven media & volume control system** inspired by BMW iDrive gesture controls. Built with **OpenCV** and **MediaPipe**, it supports both **Desktop (macOS / Windows / Linux)** and **Raspberry Pi (with Phone IP Webcam over Wi-Fi + Bluetooth Audio)**.
 
